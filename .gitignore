@@ -1,0 +1,11 @@
+# Environment & secrets
+.env
+.env.*
+
+# Dev / OS / editor artefacts
+.devtools/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

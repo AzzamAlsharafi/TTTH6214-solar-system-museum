@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06121f">
+  <meta name="description" content="An interactive 3D museum of the Solar System for curious explorers aged 10–15.">
+  <title>Solar System Museum</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Libraries (CDN, pinned versions — see README) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <canvas id="scene" aria-label="3D view of the Solar System" role="img"></canvas>
+  <div id="fx" aria-hidden="true"></div>
+  <div id="labels"></div>
+
+  <div id="ui">
+    <div id="loading" class="loading" role="status">
+      <div class="loading-inner">
+        <div class="load-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h1 class="load-title">Solar System Museum</h1>
+        <p class="load-msg">Preparing the exhibition…</p>
+        <div class="load-bar"><span></span></div>
+        <div class="load-pct">0%</div>
+      </div>
+    </div>
+    <div id="topbar" class="topbar"></div>
+  </div>
+  <div id="modals"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <noscript><p class="noscript">The Solar System Museum needs JavaScript turned on.</p></noscript>
+</body>
+</html>
